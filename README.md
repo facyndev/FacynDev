@@ -37,8 +37,8 @@ const facyn = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=facyndev&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=5170ff&text_color=ffffff&icon_color=5170ff&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=facyndev&layout=compact&bg_color=0d0d0d&title_color=5170ff&text_color=ffffff&hide_border=true&hide=css" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=facyndev&show_icons=true&include_all_commits=true&bg_color=0d0d0d&title_color=5170ff&text_color=ffffff&icon_color=5170ff&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=facyndev&layout=compact&bg_color=0d0d0d&title_color=5170ff&text_color=ffffff&hide_border=true&hide=css" alt="Top languages" />
 
 <br/>
 
